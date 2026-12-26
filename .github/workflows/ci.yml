@@ -24,5 +24,14 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Run Full Check
-        run: npm run check
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Unit & Integration Tests
+        run: npm run test
+
+      - name: Worker Tests
+        run: npm run test:worker
+
+      - name: Build
+        run: npm run build
