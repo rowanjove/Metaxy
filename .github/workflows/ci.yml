@@ -36,4 +36,5 @@ jobs:
       - name: Worker Tests
         run: |
           cp .dev.vars.example .dev.vars
+          cp -r dist/client/. dist/
           npm run test:worker
