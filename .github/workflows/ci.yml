@@ -30,8 +30,10 @@ jobs:
       - name: Unit & Integration Tests
         run: npm run test
 
-      - name: Worker Tests
-        run: npm run test:worker
-
       - name: Build
         run: npm run build
+
+      - name: Worker Tests
+        run: |
+          cp .dev.vars.example .dev.vars
+          npm run test:worker
